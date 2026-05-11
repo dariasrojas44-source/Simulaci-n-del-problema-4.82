@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Estática - Beer & Johnston",
+  "description": "Una herramienta educatíva interactiva para resolver problemas de equilibrio de cuerpos rígidos basados en el libro Mecánica Vectorial para Ingenieros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
